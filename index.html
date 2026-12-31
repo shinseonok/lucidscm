@@ -1,83 +1,167 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LUCID SUPPLY CHAIN | 루시드서플라이체인</title>
+<title>LUCID SUPPLY CHAIN | Global Logistics, Trading &amp; SCM Consulting</title>
 <style>
-:root{--navy:#081b33;--blue:#0082b4;--light:#f5f7fa;--text:#222;--muted:#5a6570}
+:root{--navy:#081b33;--navy2:#0e294b;--blue:#0082b4;--bg:#f5f7fa;--text:#1e293b;--muted:#64748b;--line:#e2e8f0}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--text);line-height:1.6;background:#fff}
-header{background:#fff;padding:12px 24px;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-.logo-img{height:44px;width:auto;display:block}
-nav a{color:var(--navy);text-decoration:none;margin-left:18px;font-size:.92rem;font-weight:700}nav a:hover{color:var(--blue)}
-.hero{background:linear-gradient(rgba(8,27,51,.78),rgba(8,27,51,.85)),url('https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;color:#fff;padding:100px 24px;text-align:center}
-.hero h1{font-size:2.2rem;font-weight:800;margin-bottom:16px;line-height:1.3}
-.hero p{font-size:1.05rem;color:#e2eaf2;max-width:660px;margin:0 auto 32px}
-.btn{display:inline-block;background:var(--blue);color:#fff;padding:14px 30px;border-radius:6px;text-decoration:none;font-weight:700;font-size:.95rem}
-section{padding:68px 24px;max-width:1040px;margin:0 auto}
-.section-title{font-size:1.7rem;color:var(--navy);margin-bottom:10px;font-weight:800}
-.section-sub{color:var(--muted);margin-bottom:32px;font-size:.98rem}
-.about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
-.about-img{width:100%;height:260px;object-fit:cover;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.08)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
-.card{background:var(--light);border-radius:8px;overflow:hidden;border-top:4px solid var(--navy);box-shadow:0 4px 12px rgba(0,0,0,.05)}
-.card.accent{border-top-color:var(--blue)}
-.card img{width:100%;height:180px;object-fit:cover;display:block}
-.card-body{padding:22px}.card h3{font-size:1.15rem;color:var(--navy);margin-bottom:10px}.card p{font-size:.93rem;color:var(--muted)}
-.contact-box{background:var(--navy);color:#fff;padding:40px 28px;border-radius:10px}
-.contact-box h2{margin-bottom:16px;font-size:1.55rem}.contact-box p{color:#d6e0ea;margin-bottom:10px;font-size:.96rem}.contact-box a{color:#56ccf2;text-decoration:none;font-weight:700}
-footer{text-align:center;padding:28px 24px;background:#051121;color:#8c9aa8;font-size:.85rem}
-@media(max-width:720px){.logo-img{height:36px}.hero{padding:76px 20px}.hero h1{font-size:1.7rem}.about-wrap{grid-template-columns:1fr}nav a{margin-left:12px;font-size:.85rem}}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);line-height:1.6;background:#fff}
+header{background:#fff;padding:12px 20px;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+.logo-img{height:40px;width:auto;display:block}
+.nav-wrap{display:flex;align-items:center;gap:18px}
+nav a{color:var(--navy);text-decoration:none;font-size:.9rem;font-weight:700}
+nav a:hover{color:var(--blue)}
+.cta-sm{background:var(--navy);color:#fff!important;padding:8px 15px;border-radius:6px;font-size:.85rem}
+.hero{background:linear-gradient(180deg,rgba(8,27,51,.84) 0%,rgba(8,27,51,.68) 100%),url('https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;color:#fff;padding:96px 24px 110px}
+.hero-in{max-width:1040px;margin:0 auto}
+.hero h1{font-size:2.6rem;font-weight:800;line-height:1.18;margin-bottom:16px;letter-spacing:-.5px}
+.hero h1 span{color:#38bdf8}
+.hero p{font-size:1.05rem;color:#e2e8f0;max-width:640px;margin-bottom:28px}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:13px 26px;border-radius:6px;text-decoration:none;font-weight:700;font-size:.95rem}
+.btn:hover{background:#026b94}
+section{padding:72px 24px;max-width:1040px;margin:0 auto}
+.tag{color:var(--blue);font-size:.82rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:8px}
+.title{font-size:1.85rem;color:var(--navy);font-weight:800;margin-bottom:10px}
+.sub{color:var(--muted);font-size:.96rem;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:transform .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(8,27,51,.08)}
+.card img{width:100%;height:185px;object-fit:cover;display:block}
+.card-b{padding:20px}
+.card h3{font-size:1.1rem;color:var(--navy);font-weight:800;margin-bottom:8px}
+.card p{font-size:.9rem;color:var(--muted)}
+.dark-sec{background:var(--navy);color:#fff;max-width:100%;padding:72px 24px}
+.dark-in{max-width:1040px;margin:0 auto}
+.dark-sec .title{color:#fff}
+.dark-sec .sub{color:#cbd5e1}
+.net-tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.net-tag{background:rgba(255,255,255,.08);border:1px solid rgba(56,189,248,.35);color:#e2e8f0;padding:8px 16px;border-radius:20px;font-size:.88rem;font-weight:600}
+.net-tag.hq{background:var(--blue);border-color:var(--blue);color:#fff}
+.clk-box{background:var(--navy2);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:22px}
+.clk-title{font-size:.95rem;font-weight:700;color:#7dd3fc;margin-bottom:14px}
+.clk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.clk{background:rgba(8,27,51,.65);padding:10px 14px;border-radius:6px;display:flex;flex-direction:column;gap:2px}
+.clk span{font-size:.82rem;color:#94a3b8}
+.clk strong{font-size:.95rem;color:#fff;font-variant-numeric:tabular-nums}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.about-img{width:100%;height:280px;object-fit:cover;border-radius:10px}
+.about-p{margin-bottom:14px;font-size:.96rem;color:#334155}
+.contact-sec{background:#061426;color:#fff;max-width:100%;padding:68px 24px 40px}
+.contact-in{max-width:1040px;margin:0 auto}
+.mail-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:20px 0 24px}
+.mail-link{font-size:1.45rem;font-weight:800;color:#38bdf8;text-decoration:none}
+.cp-btn{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:6px;font-size:.85rem;font-weight:600;cursor:pointer}
+.q-btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.q-btn{background:var(--blue);color:#fff;text-decoration:none;padding:10px 18px;border-radius:6px;font-size:.9rem;font-weight:700}
+.q-btn.out{background:transparent;border:1px solid #38bdf8;color:#38bdf8}
+.biz-info{border-top:1px solid rgba(255,255,255,.12);padding-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;font-size:.88rem;color:#94a3b8}
+.biz-info strong{display:block;color:#e2e8f0;margin-bottom:4px}
+.copy{max-width:1040px;margin:32px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.08);font-size:.82rem;color:#64748b;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:720px){.logo-img{height:32px}nav a:not(.cta-sm){display:none}.hero{padding:72px 20px}.hero h1{font-size:2rem}.about-grid{grid-template-columns:1fr}.mail-link{font-size:1.2rem}}
 </style>
 </head>
 <body>
 <header>
   <a href="#"><img src="logo.jpg" alt="LUCID SUPPLY CHAIN" class="logo-img"></a>
-  <nav><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+  <div class="nav-wrap">
+    <nav><a href="#services">Services</a> &nbsp; <a href="#network">Network</a> &nbsp; <a href="#about">About</a></nav>
+    <a href="#contact" class="cta-sm" style="text-decoration:none;font-weight:700">Contact Us</a>
+  </div>
 </header>
 <section class="hero" style="max-width:100%">
-  <h1>Clear Insight, Seamless Global Logistics</h1>
-  <p>루시드서플라이체인(LUCID SUPPLY CHAIN)은 국제물류, 프로젝트 화물, SCM 컨설팅 및 글로벌 트레이딩을 아우르는 신뢰할 수 있는 파트너입니다.</p>
-  <a href="#contact" class="btn">비즈니스 문의하기</a>
-</section>
-<section id="about">
-  <h2 class="section-title">About Us</h2>
-  <p class="section-sub">현장 중심의 전문성과 투명한 운영으로 최적의 공급망 솔루션을 제공합니다.</p>
-  <div class="about-wrap">
-    <div>
-      <p style="margin-bottom:14px">루시드서플라이체인은 다년간의 대형 프로젝트 물류 및 글로벌 SCM 실무 경험을 바탕으로, 복잡한 국제 운송과 조달 과정을 명확하고 효율적으로 설계합니다.</p>
-      <p>단순 운송 대행을 넘어 화주 관점에서의 비용 절감, 선박 용선 조건 검토, 적하보험 및 리스크 관리까지 비즈니스의 전 과정을 함께 고민합니다.</p>
-    </div>
-    <img class="about-img" src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80" alt="글로벌 물류 운영">
+  <div class="hero-in">
+    <h1>Clear Insight,<br>Global Logistics<span>.</span></h1>
+    <p>LUCID SUPPLY CHAIN delivers integrated international logistics, global trading, SCM consulting, and industrial packaging &amp; filling solutions coordinated from Seoul.</p>
+    <a href="#services" class="btn">Explore Services</a>
   </div>
 </section>
 <section id="services">
-  <h2 class="section-title">Core Services</h2>
-  <p class="section-sub">핵심 사업 영역</p>
+  <div class="tag">Our Services</div>
+  <h2 class="title">Core Business Areas</h2>
+  <p class="sub">Tailored end-to-end solutions designed for operational precision, cargo safety, and cost efficiency.</p>
   <div class="grid">
-    <div class="card accent">
-      <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80" alt="국제물류 및 프로젝트 화물">
-      <div class="card-body"><h3>국제물류 & 프로젝트 화물</h3><p>해상·항공 포워딩, 중량물 및 벌크선 용선(Chartering), 현장 맞춤형 운송 엔지니어링을 수행합니다.</p></div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80" alt="International Logistics & Chartering">
+      <div class="card-b"><h3>International Logistics &amp; Chartering</h3><p>Project &amp; heavy-lift cargo transport, bulk and heavy-lift vessel chartering, and door-to-site delivery coordination.</p></div>
     </div>
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="SCM 컨설팅 및 물류 최적화">
-      <div class="card-body"><h3>SCM 컨설팅 & 물류 최적화</h3><p>해외 입찰 물류비 분석, 적하보험 검토, 글로벌 공급망 프로세스 진단 및 개선 솔루션을 제공합니다.</p></div>
+      <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Ocean & Air Freight">
+      <div class="card-b"><h3>Ocean &amp; Air Freight Forwarding</h3><p>FCL/LCL ocean bookings, time-critical air freight, customs clearance, and seamless export/import documentation.</p></div>
     </div>
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80" alt="보관 및 트레이딩">
-      <div class="card-body"><h3>보관(Warehousing) & 트레이딩</h3><p>안전한 화물 보관·재고 관리 서비스와 더불어 글로벌 네트워크 기반의 곡물 및 원자재 트레이딩을 지원합니다.</p></div>
+      <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80" alt="Packaging & Filling">
+      <div class="card-b"><h3>Packaging &amp; Filling Services</h3><p>Export-grade industrial packaging, custom crating, container stuffing &amp; lashing, and specialized bulk cargo filling operations.</p></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="Global Trading">
+      <div class="card-b"><h3>Global Trading &amp; Sourcing</h3><p>Cross-border trading of agricultural commodities, grains, and industrial raw materials backed by verified global suppliers.</p></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="SCM Consulting">
+      <div class="card-b"><h3>SCM &amp; Logistics Consulting</h3><p>Overseas bid logistics cost analysis, marine cargo insurance review, charterparty advisory, and supply chain optimization.</p></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1559297434-fae8a1916a79?auto=format&fit=crop&w=800&q=80" alt="Warehousing & Inland">
+      <div class="card-b"><h3>Warehousing &amp; Inland Transport</h3><p>Bonded &amp; general storage, inventory control, cargo consolidation, and port-to-site container drayage and trucking.</p></div>
     </div>
   </div>
 </section>
-<section id="contact">
-  <div class="contact-box">
-    <h2>Contact Us</h2>
-    <p><strong>Company:</strong> 루시드서플라이체인 (LUCID SUPPLY CHAIN)</p>
-    <p><strong>Email:</strong> <a href="mailto:sales@lucidscm.com">sales@lucidscm.com</a></p>
-    <p><strong>Location:</strong> Seoul, Republic of Korea</p>
+<section id="network" class="dark-sec">
+  <div class="dark-in">
+    <div class="tag" style="color:#38bdf8">Global Network</div>
+    <h2 class="title">Worldwide Partner Hubs</h2>
+    <p class="sub">Coordinating shipments from Seoul with trusted local partners across Asia, the Middle East, Europe, and the Americas.</p>
+    <div class="net-tags">
+      <span class="net-tag hq">● Seoul (HQ)</span>
+      <span class="net-tag">Busan</span><span class="net-tag">Shanghai</span><span class="net-tag">Singapore</span><span class="net-tag">Ho Chi Minh</span><span class="net-tag">Dubai / Abu Dhabi</span><span class="net-tag">Rotterdam</span><span class="net-tag">New York</span><span class="net-tag">Los Angeles</span>
+    </div>
+    <div class="clk-box">
+      <div class="clk-title">🌐 Major Port Local Time (Live)</div>
+      <div id="clocks" class="clk-grid"></div>
+    </div>
   </div>
 </section>
-<footer>&copy; 2026 LUCID SUPPLY CHAIN. All rights reserved.</footer>
+<section id="about">
+  <div class="about-grid">
+    <img class="about-img" src="https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=1000&q=80" alt="Seoul">
+    <div>
+      <div class="tag">About Us</div>
+      <h2 class="title">LUCID SUPPLY CHAIN</h2>
+      <p class="about-p">Based in Seoul, Republic of Korea, LUCID SUPPLY CHAIN specializes in international logistics, global trading, SCM consulting, and industrial packaging &amp; filling services.</p>
+      <p class="about-p">Built on extensive hands-on experience in major EPC projects and global shipper supply chains, we verify every operational detail on the ground—from route feasibility and packaging standards to vessel chartering and cargo insurance.</p>
+    </div>
+  </div>
+</section>
+<section id="contact" class="contact-sec">
+  <div class="contact-in">
+    <div class="tag" style="color:#38bdf8">Contact Us</div>
+    <h2 class="title" style="color:#fff">Request a Quote</h2>
+    <p class="sub" style="color:#cbd5e1;margin-bottom:8px">Send us your cargo details, origin, destination, and target schedule for a prompt response.</p>
+    <div class="mail-row">
+      <a href="mailto:sales@lucidscm.com" class="mail-link">sales@lucidscm.com</a>
+      <button id="cpBtn" class="cp-btn" onclick="copyMail()">Copy Email</button>
+    </div>
+    <div class="q-btns">
+      <a href="mailto:sales@lucidscm.com?subject=[Logistics &amp; Packaging Quote] LUCID SUPPLY CHAIN" class="q-btn">✉️ Logistics &amp; Packaging Quote</a>
+      <a href="mailto:sales@lucidscm.com?subject=[Trading &amp; SCM Consulting] LUCID SUPPLY CHAIN" class="q-btn out">📋 Trading &amp; Consulting Inquiry</a>
+    </div>
+    <div class="biz-info">
+      <div><strong>Company</strong>LUCID SUPPLY CHAIN</div>
+      <div><strong>Representative</strong>SHIN SEON OK</div>
+      <div><strong>Business Reg. No.</strong>628-20-01823</div>
+      <div><strong>Business Scope</strong>Trade, Logistics, SCM Consulting, Packaging &amp; Filling</div>
+      <div><strong>Location</strong>Seoul, Republic of Korea</div>
+    </div>
+    <div class="copy"><span>&copy; 2026 LUCID SUPPLY CHAIN. All rights reserved.</span><a href="#" style="color:#94a3b8;text-decoration:none">Back to top ↑</a></div>
+  </div>
+</section>
+<script>
+const p=[['Busan','Asia/Seoul'],['Shanghai','Asia/Shanghai'],['Singapore','Asia/Singapore'],['Dubai','Asia/Dubai'],['Rotterdam','Europe/Amsterdam'],['New York','America/New_York'],['Los Angeles','America/Los_Angeles']];
+function tick(){const n=new Date();document.getElementById('clocks').innerHTML=p.map(([k,z])=>`<div class="clk"><span>${k}</span><strong>${new Intl.DateTimeFormat('en-GB',{timeZone:z,day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',hour12:false}).format(n)}</strong></div>`).join('')}
+tick();setInterval(tick,30000);
+function copyMail(){navigator.clipboard.writeText('sales@lucidscm.com');const b=document.getElementById('cpBtn');b.innerText='Copied ✓';setTimeout(()=>b.innerText='Copy Email',2000)}
+</script>
 </body>
 </html>
